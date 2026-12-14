@@ -1,0 +1,41 @@
+# Azure Pipelines: build, test and run the tailwag conformance e2e on Microsoft-hosted agents.
+# Mirrors .github/workflows/ci.yml so both CI systems check the same things.
+trigger:
+  branches:
+    include: [main, develop]
+
+pr:
+  branches:
+    include: ['*']
+
+pool:
+  vmImage: ubuntu-latest
+
+strategy:
+  matrix:
+    node20:
+      nodeVersion: 20.x
+    node22:
+      nodeVersion: 22.x
+    node24:
+      nodeVersion: 24.x
+
+steps:
+  - checkout: self
+    persistCredentials: false
+  - task: NodeTool@0
+    displayName: Use Node $(nodeVersion)
+    inputs:
+      versionSpec: $(nodeVersion)
+  - script: npm ci
+    displayName: Install
+  - script: npm run lint
+    displayName: Lint
+  - script: npm run typecheck
+    displayName: Typecheck
+  - script: npm run test:coverage
+    displayName: Unit tests with coverage
+  - script: npm run build
+    displayName: Build
+  - script: npm run e2e
+    displayName: End-to-end (test issuer, example server, tailwag check)
