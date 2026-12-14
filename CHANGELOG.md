@@ -1,5 +1,9 @@
 # tailwag
 
+## 0.1.2
+
+Documentation only: README conformance coverage table and Azure Pipelines badge. CI now also runs on Azure Pipelines (`azure-pipelines.yml`). No code changes.
+
 ## 0.1.1
 
 Documentation only: README badges. No code changes.
