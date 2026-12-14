@@ -9,6 +9,7 @@ access tokens for your MCP servers. Includes a local test issuer and a conforman
 [![types](https://img.shields.io/npm/types/tailwag)](https://www.npmjs.com/package/tailwag)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![ci](https://github.com/frankTurtle/tailwag/actions/workflows/ci.yml/badge.svg)](https://github.com/frankTurtle/tailwag/actions/workflows/ci.yml)
+[![Azure Pipelines](https://dev.azure.com/frankturtle/tailwag/_apis/build/status%2FfrankTurtle.tailwag?branchName=develop)](https://dev.azure.com/frankturtle/tailwag/_build/latest?definitionId=12&branchName=develop)
 [![CodeQL](https://github.com/frankTurtle/tailwag/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/frankTurtle/tailwag/actions/workflows/github-code-scanning/codeql)
 [![rollcage](https://github.com/frankTurtle/tailwag/actions/workflows/rollcage.yml/badge.svg)](https://github.com/frankTurtle/tailwag/actions/workflows/rollcage.yml)
 [![coverage: at least 95% of core lines](https://img.shields.io/badge/core%20coverage-%E2%89%A595%25-brightgreen)](vitest.config.ts)
